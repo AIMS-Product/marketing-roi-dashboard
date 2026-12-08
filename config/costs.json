@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "currency": "USD",
+  "timezone": "America/Los_Angeles",
+  "confirmation_date": "2026-12-08",
+  "confirmation_source": "Jess Mayo confirmed November costs in the dashboard request.",
+  "recurring_from": "2026-11-01",
+  "recurring_fees": {
+    "Internal Webinar": {"amount": 7500, "kind": "agency", "scenario_toggle": true},
+    "Website": {"amount": 600, "kind": "agency", "scenario_toggle": false},
+    "YouTube": {"amount": 5000, "kind": "monthly cost", "scenario_toggle": false}
+  },
+  "ad_channels": ["Google Ads", "Internal Webinar", "Meta Ads"],
+  "confirmed_zero_months": {
+    "2026-11": ["Instagram", "Linkedin", "X", "Anthony IG", "LTF - In-House", "Low Ticket Funnel", "Mike Newsletter", "GoHighLevel", "Sales Reactivation", "WWWS", "Reactivation Email", "Q4 Misc Traffic Cam", "Website - OG - Cam"]
+  },
+  "monthly_overrides": {},
+  "unallocated_channels": ["Unknown (Needs Review)"],
+  "notes": [
+    "Recurring monthly fees are carried forward until changed. November-only zero-cost confirmations are not silently carried into later months.",
+    "Weekly fixed fees are allocated by calendar day, including cross-month weeks. A monthly view includes the full monthly fee.",
+    "Webinar ads-only and agency-included views are alternatives, never additive.",
+    "Unknown-source calls have no allocated channel cost; their cost per stage remains blank."
+  ]
+}
