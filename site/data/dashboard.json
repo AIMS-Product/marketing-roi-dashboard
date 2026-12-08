@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Marketing channel ROI",
   "reporting_timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-08T20:03:46.330337+00:00",
+  "updated_at": "2026-12-08T20:05:29.337150+00:00",
   "default_period": "month:2026-11",
   "costs_confirmed_at": "2026-12-08",
   "periods": [
@@ -23,7 +23,7 @@
         "cutoff": "2026-11-30T21:30:11.022068-08:00",
         "rules_version": "booked_calls.v2.18-verified-vp-reassignment"
       },
-      "sales_checked_at": "2026-12-08T20:03:43.537497+00:00",
+      "sales_checked_at": "2026-12-08T20:05:28.537620+00:00",
       "sales_audit": {
         "source_wins": 46,
         "wescale_excluded": 18,
@@ -842,7 +842,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-08T20:03:39.058Z"
+      "spend_checked_at": "2026-12-08T20:05:26.585Z"
     },
     {
       "id": "month:2026-12",
@@ -861,7 +861,7 @@
         "cutoff": "2026-12-08T07:30:04.173856-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:03:45.507050+00:00",
+      "sales_checked_at": "2026-12-08T20:05:29.127342+00:00",
       "sales_audit": {
         "source_wins": 19,
         "wescale_excluded": 7,
@@ -1604,7 +1604,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-08T20:03:39.058Z"
+      "spend_checked_at": "2026-12-08T20:05:26.585Z"
     },
     {
       "id": "week:2026-11-27",
@@ -1623,7 +1623,7 @@
         "cutoff": "2026-12-08T07:30:04.173856-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:03:45.998988+00:00",
+      "sales_checked_at": "2026-12-08T20:05:29.246729+00:00",
       "sales_audit": {
         "source_wins": 16,
         "wescale_excluded": 4,
@@ -2262,7 +2262,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-08T20:03:39.058Z"
+      "spend_checked_at": "2026-12-08T20:05:26.585Z"
     },
     {
       "id": "week:2026-12-04",
@@ -2281,7 +2281,7 @@
         "cutoff": "2026-12-08T07:30:04.173856-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:03:46.328942+00:00",
+      "sales_checked_at": "2026-12-08T20:05:29.336266+00:00",
       "sales_audit": {
         "source_wins": 11,
         "wescale_excluded": 6,
@@ -2832,7 +2832,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-08T20:03:39.058Z"
+      "spend_checked_at": "2026-12-08T20:05:26.585Z"
     }
   ]
 }
