@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '30 9 * * 5'
+      timezone: America/New_York
+    - cron: '45 9 1 * *'
+      timezone: America/New_York
 permissions:
   contents: read
   pages: write
@@ -13,6 +18,11 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -22,10 +32,58 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
-      - run: node --test tests/format.test.mjs
+      - run: node --test tests/*.test.mjs
+      - name: Refresh verified marketing results and costs
+        if: github.event_name != 'push'
+        env:
+          CLOSE_API_KEY: ${{ secrets.CLOSE_API_KEY }}
+          ROI_SPEND_TOKEN: ${{ secrets.ROI_SPEND_TOKEN }}
+        run: python3 tools/cloud_refresh.py
+      - name: Verify refreshed report
+        if: github.event_name != 'push'
+        run: python3 -m unittest discover -s tests
+      - name: Save public aggregate report only
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- site/data/dashboard.json
+          git diff --cached --check
+          python3 - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(['git', 'diff', '--cached', '--name-only'], text=True).splitlines()
+          assert all(path == 'site/data/dashboard.json' for path in paths), 'Unexpected staged file'
+          PY
+          git status --short
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email 'github-actions[bot]@users.noreply.github.com'
+            git commit -m '[NORMAL] Refresh verified marketing ROI report'
+            git push origin HEAD:main
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify published report
+        run: |
+          python3 - <<'PY'
+          import hashlib, pathlib, time, urllib.request
+          expected = hashlib.sha256(pathlib.Path('site/data/dashboard.json').read_bytes()).hexdigest()
+          url = 'https://aims-product.github.io/marketing-roi-dashboard/data/dashboard.json'
+          for attempt in range(8):
+              try:
+                  req = urllib.request.Request(url + '?run=${{ github.run_id }}-' + str(attempt), headers={'Cache-Control': 'no-cache'})
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      actual = hashlib.sha256(response.read()).hexdigest()
+                  if actual == expected:
+                      print('Published report matches verified data')
+                      break
+              except Exception:
+                  pass
+              if attempt == 7:
+                  raise SystemExit('Published report did not match this run')
+              time.sleep(5)
+          PY
