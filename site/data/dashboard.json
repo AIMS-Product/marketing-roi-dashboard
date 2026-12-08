@@ -2,9 +2,117 @@
   "schema_version": 1,
   "title": "Marketing channel ROI",
   "reporting_timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-08T20:15:40.318132+00:00",
+  "updated_at": "2026-12-08T20:59:44.774247+00:00",
   "default_period": "month:2026-11",
   "costs_confirmed_at": "2026-12-08",
+  "goals": {
+    "effective_from": "2027-01-01",
+    "base_month": "2027-01",
+    "monthly_growth_rate": 0.01,
+    "metric": "booked",
+    "source": "Jess supplied January targets and confirmed 1% monthly growth in the dashboard chat on December 8, 2026.",
+    "weekly_basis": "Month of Friday start; supplied weekly targets and total are independently rounded.",
+    "groups": [
+      {
+        "key": "instagram",
+        "label": "Instagram",
+        "channels": [
+          "Instagram"
+        ],
+        "month": {
+          "minimum": 140,
+          "stretch": 360
+        },
+        "week": {
+          "minimum": 32,
+          "stretch": 83
+        }
+      },
+      {
+        "key": "webinar",
+        "label": "Webinar",
+        "channels": [
+          "Internal Webinar"
+        ],
+        "month": {
+          "minimum": 120,
+          "stretch": 200
+        },
+        "week": {
+          "minimum": 28,
+          "stretch": 46
+        }
+      },
+      {
+        "key": "youtube",
+        "label": "YouTube",
+        "channels": [
+          "YouTube"
+        ],
+        "month": {
+          "minimum": 60,
+          "stretch": 100
+        },
+        "week": {
+          "minimum": 14,
+          "stretch": 23
+        }
+      },
+      {
+        "key": "google",
+        "label": "Google Ads",
+        "channels": [
+          "Google Ads"
+        ],
+        "month": {
+          "minimum": 50,
+          "stretch": 70
+        },
+        "week": {
+          "minimum": 12,
+          "stretch": 16
+        }
+      },
+      {
+        "key": "other",
+        "label": "Other channels combined",
+        "shared": true,
+        "channels": [
+          "Website",
+          "Website - OG - Cam",
+          "Linkedin",
+          "LinkedIn",
+          "X",
+          "Anthony IG",
+          "Anthony X",
+          "Anthony LinkedIn",
+          "Mike Newsletter",
+          "Newsletter",
+          "Podcast",
+          "Mike Podcast",
+          "VP Podcast"
+        ],
+        "month": {
+          "minimum": 25,
+          "stretch": 100
+        },
+        "week": {
+          "minimum": 6,
+          "stretch": 23
+        }
+      }
+    ],
+    "total": {
+      "month": {
+        "minimum": 395,
+        "stretch": 830
+      },
+      "week": {
+        "minimum": 91,
+        "stretch": 192
+      }
+    }
+  },
   "periods": [
     {
       "id": "month:2026-10",
@@ -24,7 +132,7 @@
         "rules_version": "booked_calls.v2.7-explicit-eduardo-tara-pearl-title-map-20261031",
         "basis": "Pinned historical MTD archive"
       },
-      "sales_checked_at": "2026-12-08T20:15:34.373982+00:00",
+      "sales_checked_at": "2026-12-08T20:59:42.427504+00:00",
       "sales_audit": {
         "source_wins": 63,
         "wescale_excluded": 4,
@@ -603,7 +711,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-08T20:15:25.669Z"
+      "spend_checked_at": "2026-12-08T20:59:38.453Z"
     },
     {
       "id": "month:2026-11",
@@ -622,7 +730,7 @@
         "cutoff": "2026-11-30T21:30:11.022068-08:00",
         "rules_version": "booked_calls.v2.18-verified-vp-reassignment"
       },
-      "sales_checked_at": "2026-12-08T20:15:37.969642+00:00",
+      "sales_checked_at": "2026-12-08T20:59:43.704841+00:00",
       "sales_audit": {
         "source_wins": 46,
         "wescale_excluded": 18,
@@ -1441,7 +1549,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-08T20:15:25.669Z"
+      "spend_checked_at": "2026-12-08T20:59:38.453Z"
     },
     {
       "id": "month:2026-12",
@@ -1451,16 +1559,16 @@
       "end_exclusive": "2027-01-01",
       "cost_end_exclusive": "2026-12-09",
       "status": "to_date",
-      "source_cutoff": "2026-12-08T07:30:04.173856-08:00",
+      "source_cutoff": "2026-12-08T08:00:05.409198-08:00",
       "source": {
-        "release_id": "9114100dfcd97ebf1fb70c34",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd.json",
-        "checksum": "5fc24489431f23ab28589e7e27ae30f1561442037a80179fefd7ad3c5914467f",
-        "cutoff": "2026-12-08T07:30:04.173856-08:00",
+        "release_id": "80214f1e18cec8775609fbb2",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd.json",
+        "checksum": "1148cdf85f70ec7cfa85dedad5c01876461294553e2b54ac35cdec46ea09c9e9",
+        "cutoff": "2026-12-08T08:00:05.409198-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:15:39.623940+00:00",
+      "sales_checked_at": "2026-12-08T20:59:44.468195+00:00",
       "sales_audit": {
         "source_wins": 19,
         "wescale_excluded": 7,
@@ -2203,7 +2311,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-08T20:15:25.669Z"
+      "spend_checked_at": "2026-12-08T20:59:38.453Z"
     },
     {
       "id": "week:2026-11-27",
@@ -2215,14 +2323,14 @@
       "status": "complete",
       "source_cutoff": "2026-12-04T00:00:00-08:00",
       "source": {
-        "release_id": "9114100dfcd97ebf1fb70c34",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd-week-2026-11-27.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd.json",
-        "checksum": "5fc24489431f23ab28589e7e27ae30f1561442037a80179fefd7ad3c5914467f",
-        "cutoff": "2026-12-08T07:30:04.173856-08:00",
+        "release_id": "80214f1e18cec8775609fbb2",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd-week-2026-11-27.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd.json",
+        "checksum": "1148cdf85f70ec7cfa85dedad5c01876461294553e2b54ac35cdec46ea09c9e9",
+        "cutoff": "2026-12-08T08:00:05.409198-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:15:39.969024+00:00",
+      "sales_checked_at": "2026-12-08T20:59:44.644975+00:00",
       "sales_audit": {
         "source_wins": 16,
         "wescale_excluded": 4,
@@ -2861,7 +2969,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-08T20:15:25.669Z"
+      "spend_checked_at": "2026-12-08T20:59:38.453Z"
     },
     {
       "id": "week:2026-12-04",
@@ -2871,16 +2979,16 @@
       "end_exclusive": "2026-12-11",
       "cost_end_exclusive": "2026-12-09",
       "status": "to_date",
-      "source_cutoff": "2026-12-08T07:30:04.173856-08:00",
+      "source_cutoff": "2026-12-08T08:00:05.409198-08:00",
       "source": {
-        "release_id": "9114100dfcd97ebf1fb70c34",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd-week-2026-12-04.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/9114100dfcd97ebf1fb70c34/mtd.json",
-        "checksum": "5fc24489431f23ab28589e7e27ae30f1561442037a80179fefd7ad3c5914467f",
-        "cutoff": "2026-12-08T07:30:04.173856-08:00",
+        "release_id": "80214f1e18cec8775609fbb2",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd-week-2026-12-04.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/80214f1e18cec8775609fbb2/mtd.json",
+        "checksum": "1148cdf85f70ec7cfa85dedad5c01876461294553e2b54ac35cdec46ea09c9e9",
+        "cutoff": "2026-12-08T08:00:05.409198-08:00",
         "rules_version": "booked_calls.v2.21-verified-lane2-closer-calendar"
       },
-      "sales_checked_at": "2026-12-08T20:15:40.316790+00:00",
+      "sales_checked_at": "2026-12-08T20:59:44.772956+00:00",
       "sales_audit": {
         "source_wins": 11,
         "wescale_excluded": 6,
@@ -3431,115 +3539,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-08T20:15:25.669Z"
+      "spend_checked_at": "2026-12-08T20:59:38.453Z"
     }
-  ],
-  "goals": {
-    "effective_from": "2027-01-01",
-    "base_month": "2027-01",
-    "monthly_growth_rate": 0.01,
-    "metric": "booked",
-    "source": "Jess supplied January targets and confirmed 1% monthly growth in the dashboard chat on December 8, 2026.",
-    "weekly_basis": "Month of Friday start; supplied weekly targets and total are independently rounded.",
-    "groups": [
-      {
-        "key": "instagram",
-        "label": "Instagram",
-        "channels": [
-          "Instagram"
-        ],
-        "month": {
-          "minimum": 140,
-          "stretch": 360
-        },
-        "week": {
-          "minimum": 32,
-          "stretch": 83
-        }
-      },
-      {
-        "key": "webinar",
-        "label": "Webinar",
-        "channels": [
-          "Internal Webinar"
-        ],
-        "month": {
-          "minimum": 120,
-          "stretch": 200
-        },
-        "week": {
-          "minimum": 28,
-          "stretch": 46
-        }
-      },
-      {
-        "key": "youtube",
-        "label": "YouTube",
-        "channels": [
-          "YouTube"
-        ],
-        "month": {
-          "minimum": 60,
-          "stretch": 100
-        },
-        "week": {
-          "minimum": 14,
-          "stretch": 23
-        }
-      },
-      {
-        "key": "google",
-        "label": "Google Ads",
-        "channels": [
-          "Google Ads"
-        ],
-        "month": {
-          "minimum": 50,
-          "stretch": 70
-        },
-        "week": {
-          "minimum": 12,
-          "stretch": 16
-        }
-      },
-      {
-        "key": "other",
-        "label": "Other channels combined",
-        "shared": true,
-        "channels": [
-          "Website",
-          "Website - OG - Cam",
-          "Linkedin",
-          "LinkedIn",
-          "X",
-          "Anthony IG",
-          "Anthony X",
-          "Anthony LinkedIn",
-          "Mike Newsletter",
-          "Newsletter",
-          "Podcast",
-          "Mike Podcast",
-          "VP Podcast"
-        ],
-        "month": {
-          "minimum": 25,
-          "stretch": 100
-        },
-        "week": {
-          "minimum": 6,
-          "stretch": 23
-        }
-      }
-    ],
-    "total": {
-      "month": {
-        "minimum": 395,
-        "stretch": 830
-      },
-      "week": {
-        "minimum": 91,
-        "stretch": 192
-      }
-    }
-  }
+  ]
 }
