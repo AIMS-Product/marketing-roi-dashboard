@@ -34,5 +34,8 @@ class Reporting(unittest.TestCase):
   self.assertEqual(b['roi'],162.9)
   for k in ['booked','shown','closed','revenue']:self.assertEqual(a[k],b[k])
  def test_empty_scenario(self):
-  self.assertEqual(costs.scenario([],self.month,self.ledger,{},True)['totals']['cost'],0)
+  result=costs.scenario([],self.month,self.ledger,{},True)
+  self.assertEqual(result['totals']['fee'],13100)
+  self.assertIsNone(result['totals']['cost'])
+  self.assertEqual(len(result['rows']),5)
 if __name__=='__main__':unittest.main()

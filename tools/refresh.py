@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import sys
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,6 +35,9 @@ def spend_index(document):
         if key in result:
             raise ValueError("Duplicate ad channel/day: " + str(key))
         if row["spend"] is not None:
+            amount = Decimal(str(row["spend"]))
+            if not amount.is_finite() or amount < 0:
+                raise ValueError("Ad spend must be a finite nonnegative amount")
             result[key] = row["spend"]
     return result
 

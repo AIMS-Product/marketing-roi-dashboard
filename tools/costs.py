@@ -85,6 +85,11 @@ def metrics(row, allocated):
 
 
 def scenario(rows, period, ledger, spend, agency):
+    rows = list(rows)
+    present = {row["channel"] for row in rows}
+    for channel in sorted(set(ledger["recurring_fees"]) | set(ledger["ad_channels"])):
+        if channel not in present:
+            rows.append({"channel": channel, "booked": 0, "shown": 0, "closed": 0, "revenue": 0})
     output = [metrics(row, expense(row["channel"], period, ledger, spend, agency)) for row in rows]
     pending = [row["channel"] for row in output if row["state"] == "pending"]
     total_cost = sum(number(row["known_cost"]) for row in output)
