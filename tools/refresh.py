@@ -137,6 +137,22 @@ def main():
         fresh.append(frame["id"])
         print(json.dumps({"period": frame["id"], "booked": frame["scenarios"]["with_agency"]["totals"]["booked"],
                           "closed": receipt["retained_wins"], "costs_pending": frame["scenarios"]["with_agency"]["pending_cost_channels"]}), flush=True)
+    # Later cost confirmations also repair retained weeks, without changing their source results.
+    for identity, frame in existing.items():
+        if identity in fresh:
+            continue
+        rows = [{key: row[key] for key in ("channel", "booked", "shown", "closed", "revenue")}
+                for row in frame["scenarios"]["with_agency"]["rows"]]
+        first = dt.date.fromisoformat(frame["start"])
+        last = dt.date.fromisoformat(frame["cost_end_exclusive"])
+        required = [(day.isoformat(), channel) for day in costs.dates(first, last) for channel in ledger["ad_channels"]]
+        if all(key in spend for key in required):
+            frame["scenarios"] = {"with_agency": costs.scenario(rows, frame, ledger, spend, True),
+                                  "without_webinar_agency": costs.scenario(rows, frame, ledger, spend, False)}
+            frame["spend_checked_at"] = spend_document.get("retrieved_at")
+            if frame.get("revenue_pending"):
+                for scenario in frame["scenarios"].values():
+                    scenario["totals"]["roi"] = None
     document = {"schema_version": 1, "title": "Marketing channel ROI", "reporting_timezone": "America/Los_Angeles",
                 "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "default_period": previous.get("default_period", "month:2026-11"),
                 "costs_confirmed_at": ledger["confirmation_date"], "periods": sorted(existing.values(), key=lambda f: (f["kind"], f["start"]))}
