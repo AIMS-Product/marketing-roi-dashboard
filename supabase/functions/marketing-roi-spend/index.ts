@@ -22,8 +22,8 @@ Deno.serve(async(req:Request)=>{
   const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(token));
   const digest=[...new Uint8Array(bytes)].map(v=>v.toString(16).padStart(2,'0')).join('');
   if(digest!==TOKEN_SHA256)return json({error:'unauthorized'},401);
-  const u=new URL(req.url),start=u.searchParams.get('start')||'2026-11-01',end=u.searchParams.get('end')||new Date().toISOString().slice(0,10);
-  if(start!=='2026-11-01'||!/^\d{4}-\d{2}-\d{2}$/.test(end)||end<start||end>new Date().toISOString().slice(0,10))return json({error:'invalid_dates'},400);
+  const u=new URL(req.url),start=u.searchParams.get('start')||'2026-10-01',end=u.searchParams.get('end')||new Date().toISOString().slice(0,10);
+  if(!['2026-10-01','2026-11-01'].includes(start)||!/^\d{4}-\d{2}-\d{2}$/.test(end)||end<start||end>new Date().toISOString().slice(0,10))return json({error:'invalid_dates'},400);
   try{
     const [google,raw,meta]=await Promise.all([
       pages('google_ads_campaign_daily','day,campaign_id,cost',start,end,'day.asc,campaign_id.asc'),

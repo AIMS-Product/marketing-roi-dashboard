@@ -17,7 +17,7 @@ def main():
     token=os.environ.get('ROI_SPEND_TOKEN')
     if not token or not os.environ.get('CLOSE_API_KEY'):
         raise SystemExit('Required reporting credentials are missing')
-    req=urllib.request.Request(URL+'?start=2026-11-01&end='+now.date().isoformat(),headers={'Authorization':'Bearer '+token},method='GET')
+    req=urllib.request.Request(URL+'?start=2026-10-01&end='+now.date().isoformat(),headers={'Authorization':'Bearer '+token},method='GET')
     try:
         with urllib.request.urlopen(req,timeout=120) as response: spend=json.load(response)
     except urllib.error.HTTPError as e:
@@ -26,7 +26,7 @@ def main():
         raise SystemExit('Spend source validation failed')
     path=ROOT/'.local/spend.json';path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(spend))
-    months=sorted({'2026-11',now.strftime('%Y-%m'),(now.replace(day=1)-dt.timedelta(days=1)).strftime('%Y-%m')})
+    months=sorted({'2026-10','2026-11',now.strftime('%Y-%m'),(now.replace(day=1)-dt.timedelta(days=1)).strftime('%Y-%m')})
     subprocess.run([sys.executable,str(ROOT/'tools/refresh.py'),'--read','--max-writes','0','--spend-input',str(path),'--months',*months],cwd=ROOT,check=True)
 
 if __name__=='__main__':main()

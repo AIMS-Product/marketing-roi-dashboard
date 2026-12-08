@@ -35,7 +35,9 @@ def expense(channel, period, ledger, spend, include_webinar_agency=True):
                     "kind": (recurring_rule or {}).get("kind", "monthly override")}
     fee = Decimal(0)
     fee_kind = fee_rule["kind"] if fee_rule else ""
-    if fee_rule and start >= dt.date.fromisoformat(ledger["recurring_from"]):
+    fee_confirmed = not fee_rule or start >= dt.date.fromisoformat(ledger["recurring_from"]) or override is not None
+    agency_excluded = bool(fee_rule and fee_rule.get("scenario_toggle") and not include_webinar_agency)
+    if fee_rule and fee_confirmed:
         amount = number(fee_rule["amount"])
         if fee_rule.get("scenario_toggle") and not include_webinar_agency:
             amount = Decimal(0)
@@ -49,6 +51,8 @@ def expense(channel, period, ledger, spend, include_webinar_agency=True):
                     day_amount = Decimal(0)
                 fee += day_amount / calendar.monthrange(day.year, day.month)[1]
     pending = []
+    if not fee_confirmed and not agency_excluded:
+        pending.append(month + " fee confirmation")
     ad_total = Decimal(0)
     if channel in ledger["ad_channels"]:
         for day in dates(start, end):
@@ -63,7 +67,7 @@ def expense(channel, period, ledger, spend, include_webinar_agency=True):
                 pending.append(day.strftime("%Y-%m"))
     known = fee + ad_total
     return {"cost": None if pending else rounded(known), "cost_exact": None if pending else str(known), "known_cost": rounded(known),
-            "fee": rounded(fee), "ads": rounded(ad_total),
+            "fee": rounded(fee) if fee_confirmed or agency_excluded else None, "ads": rounded(ad_total),
             "state": "pending" if pending else "confirmed", "pending": sorted(set(pending)),
             "fee_kind": fee_kind}
 
@@ -97,6 +101,6 @@ def scenario(rows, period, ledger, spend, agency):
               "shown": sum(row["shown"] for row in output), "closed": sum(row["closed"] for row in output),
               "revenue": rounded(sum(number(row["revenue"]) for row in output))}
     totals = metrics(totals, {"cost": None if pending else rounded(total_cost), "known_cost": rounded(total_cost),
-                             "fee": rounded(sum(number(row["fee"] or 0) for row in output)), "ads": None,
+                             "fee": None if any(row["state"] == "pending" and row["fee"] is None for row in output) else rounded(sum(number(row["fee"] or 0) for row in output)), "ads": None,
                              "state": "pending" if pending else "confirmed", "pending": pending, "fee_kind": ""})
     return {"rows": output, "totals": totals, "pending_cost_channels": pending}

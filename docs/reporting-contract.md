@@ -6,6 +6,8 @@ The November 2026 baseline approved by Jess contains 152 booked, 71 shown, 11 wo
 
 Read the public MTD shared-release pointer, immutable manifest and mtd.json. Verify release identity, rule version, roster provenance and SHA-256. Archived months are resolved to their immutable release, not substituted with the live month. Friday-Thursday weeks come only from exact Friday-start published weekly views. Do not transform Monday weeks or add partial weekly totals together.
 
+October 2026 predates the shared publication format. Read its verified Git-pinned archive using `config/legacy-archives.json`; check SHA-256, period and historical rule version. No arbitrary unsigned archive fallback is allowed. October retains the MTD archive's 223 Marketing plus Social DM bookings and 117 shows; native period wins are independently filtered. October's historical Monday-based weekly archives are not presented as Friday–Thursday weeks.
+
 The public source's call counts and source cutoff remain explicit. A historical month whose last source cutoff precedes month-end is a snapshot, not a claim of later full-day coverage. Period wins are checked independently against Close by date_won. A period close can originate from an earlier booking. The page must never imply a booking-to-close cohort conversion rate.
 
 All reporting windows use America/Los_Angeles, retaining the MTD convention. Recurring refresh jobs are scheduled in America/New_York.
@@ -35,6 +37,8 @@ ROI is `(contracted revenue - included cost) / included cost`. It is not realize
 ## Update routine
 
 Weekly: Friday morning, report the preceding complete Friday-Thursday period and retain the current week as a separately marked partial view. Monthly: the first morning of the new month, report the preceding calendar month and retain the current month-to-date view.
+
+Daily refresh added December 8: run at 09:30 America/New_York every day, refreshing the same calendar-month and exact Friday–Thursday views. This replaces the Friday-only trigger; Friday is still included. The first-day 09:45 monthly trigger remains. Refresh cadence and reporting date windows are independent. Spend history now starts October 1, 2026. Unconfirmed historical fees remain pending, never zero.
 
 Automation reads source data, updates only this repository, runs checks, inspects staged file scope, publishes aggregate data and verifies the Pages deployment. Source errors preserve the last valid dataset. Missing cost confirmations do not block valid call/result updates; totals and ROI must show the missing-cost state. Ask Jess once for a new month's missing confirmations, not every weekly run.
 

@@ -1,6 +1,8 @@
 import json,unittest
+import hashlib
+from unittest.mock import patch
 from pathlib import Path
-from tools import costs
+from tools import costs,source
 from tools.refresh import validate_public,spend_index
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -19,6 +21,26 @@ class Reporting(unittest.TestCase):
   self.assertEqual(costs.expense('Instagram',self.month,self.ledger,{})['cost'],0)
   p={**self.month,'start':'2026-12-01','cost_end_exclusive':'2027-01-01'}
   self.assertIsNone(costs.expense('Instagram',p,self.ledger,{})['cost'])
+ def test_pre_confirmation_fees_unknown_not_zero(self):
+  p={**self.month,'start':'2026-10-01','cost_end_exclusive':'2026-11-01'}
+  for channel in ['Website','YouTube','Internal Webinar']:
+   r=costs.expense(channel,p,self.ledger,{})
+   self.assertIsNone(r['cost']);self.assertIsNone(r['fee'])
+ def test_historical_webinar_ads_only_does_not_require_agency_fee(self):
+  p={'start':'2026-10-01','cost_end_exclusive':'2026-10-02','kind':'week'}
+  r=costs.expense('Internal Webinar',p,self.ledger,{('2026-10-01','Internal Webinar'):'50'},False)
+  self.assertEqual(r['cost'],50);self.assertEqual(r['fee'],0)
+ def test_verified_legacy_archive(self):
+  archive={'view':{'month':'2026-10'},'rules_version':'historical','source_cutoff':'2026-11-01T00:00:00-07:00'}
+  raw=json.dumps(archive).encode();pins={'2026-10':{'commit':'a'*40,'sha256':hashlib.sha256(raw).hexdigest(),'rules_version':'historical'}}
+  with patch.object(source,'public_json',return_value=archive),patch.object(source,'public_bytes',return_value=raw),patch.object(Path,'read_text',return_value=json.dumps(pins)):
+   result,receipt=source.month_source('2026-10',{'view':{'month':'2026-12'}},{})
+   self.assertEqual(result,archive);self.assertEqual(receipt['checksum'],pins['2026-10']['sha256'])
+   self.assertIn('a'*40,receipt['data_url'])
+ def test_unverified_legacy_archive_rejected(self):
+  with patch.object(source,'public_json',return_value={'view':{'month':'2026-09'}}):
+   with self.assertRaisesRegex(ValueError,'no verified publication'):
+    source.month_source('2026-09',{'view':{'month':'2026-12'}},{})
  def test_undefined_metrics(self):
   self.assertIsNone(costs.unit(100,0))
   self.assertEqual(costs.unit(0,2),0)

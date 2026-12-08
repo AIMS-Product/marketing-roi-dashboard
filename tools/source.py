@@ -55,6 +55,22 @@ def month_source(month, current, provenance):
     if current["view"]["month"] == month:
         return current, provenance
     archive = public_json(ARCHIVES + "data-" + month + ".json")
+    if not archive.get("publication"):
+        # Older MTD archives precede the joint release manifest. Pin their verified Git content.
+        pins = json.loads((Path(__file__).resolve().parents[1] / "config/legacy-archives.json").read_text())
+        pin = pins.get(month)
+        if not pin:
+            raise ValueError("Historical archive has no verified publication or pinned Git source")
+        url = "https://raw.githubusercontent.com/AIMS-Product/mtd-funnel-dashboard/" + pin["commit"] + "/v2/archives/data-" + month + ".json"
+        raw = public_bytes(url)
+        if hashlib.sha256(raw).hexdigest() != pin["sha256"]:
+            raise ValueError("Historical archive checksum mismatch")
+        archive = json.loads(raw)
+        if archive["view"]["month"] != month or archive["rules_version"] != pin["rules_version"]:
+            raise ValueError("Historical archive period or rules mismatch")
+        return archive, {"archive_commit": pin["commit"], "url": ARCHIVES + month + ".html",
+                         "data_url": url, "checksum": pin["sha256"], "cutoff": archive["source_cutoff"],
+                         "rules_version": archive["rules_version"], "basis": "Pinned historical MTD archive"}
     data, source = release(archive["publication"]["release_id"])
     if data["view"]["month"] != month:
         raise ValueError("Archive release belongs to a different month")

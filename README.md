@@ -9,7 +9,7 @@ The existing MTD and rep dashboards are read-only sources. This repository does 
 Read `AGENTS.md` and `docs/reporting-contract.md`. Use the connected Supabase reporting project to supply actual daily Google/Meta spend in ignored `.local/spend.json`, shaped as `{ "retrieved_at": "ISO timestamp", "daily": [{ "day": "YYYY-MM-DD", "channel": "Google Ads", "spend": "123.45" }] }`. Channels are Google Ads, Internal Webinar, Meta Ads. Reconcile Google campaign costs with raw campaign costMicros; check Meta campaign/day duplicates before exporting. Do not fill missing days with zero.
 
 ```
-python3 tools/refresh.py --read --max-writes 0 --env-file '/Users/jessmayo/AIMS Projects/Content Planning/.env' --spend-input .local/spend.json --months 2026-11
+python3 tools/refresh.py --read --max-writes 0 --env-file '/Users/jessmayo/AIMS Projects/Content Planning/.env' --spend-input .local/spend.json --months 2026-10 2026-11
 python3 -m unittest discover -s tests
 node --test tests/format.test.mjs
 ```
@@ -18,7 +18,9 @@ The refresh verifies public MTD releases and reads Close without writing to sour
 
 Edit dated fees and confirmations in `config/costs.json`, then rerun the refresh. Monthly overrides are keyed by YYYY-MM and raw channel name. Unknown costs remain pending. Monthly fees are full month; Friday–Thursday weekly fees accrue per calendar day.
 
-Review git status and the staged diff before committing. Push main to deploy this site's own GitHub Pages workflow. GitHub Actions also refreshes the data every Friday at 09:30 Eastern and on the first of each month at 09:45 Eastern, independently of any Mac. Use the workflow's Run workflow button for an immediate refresh. Scheduled runs may start a little later if GitHub is busy.
+Review git status and the staged diff before committing. Push main to deploy this site's own GitHub Pages workflow. GitHub Actions also refreshes the data daily at 09:30 Eastern and on the first of each month at 09:45 Eastern, independently of any Mac. Friday–Thursday weeks and calendar months remain separate report views; daily refresh does not change their boundaries. Use the workflow's Run workflow button for an immediate refresh. Scheduled runs may start a little later if GitHub is busy.
+
+October 2026 is included from the historical MTD archive. It predates shared release manifests, so `config/legacy-archives.json` pins its verified Git commit, SHA-256 and rule version. Its historical call attribution stays explicit; period wins are independently checked using the same Lane 2 and WeScale exclusions. Pre-November fees and organic costs stay pending until confirmed. The hosted spend reader covers October 1, 2026 onward.
 
 The workflow reads `CLOSE_API_KEY` and `ROI_SPEND_TOKEN` from encrypted repository secrets. `tools/cloud_refresh.py` obtains verified daily aggregate spend from the isolated `marketing-roi-spend` Supabase function, then runs the existing GET-only collector. The function checks its own high-entropy bearer token against a SHA-256 verifier, reads only the three reporting tables, and returns only day/channel/spend plus verification results. It never returns campaign records or database credentials. The database service credential remains inside Supabase; GitHub has only the aggregate-read token. No RLS policy, table or existing MTD deployment is changed.
 
