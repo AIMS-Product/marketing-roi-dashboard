@@ -155,7 +155,8 @@ def main():
                     scenario["totals"]["roi"] = None
     document = {"schema_version": 1, "title": "Marketing channel ROI", "reporting_timezone": "America/Los_Angeles",
                 "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(), "default_period": previous.get("default_period", "month:2026-11"),
-                "costs_confirmed_at": ledger["confirmation_date"], "periods": sorted(existing.values(), key=lambda f: (f["kind"], f["start"]))}
+                "costs_confirmed_at": ledger["confirmation_date"], "goals": json.loads((ROOT / "config/goals.json").read_text()),
+                "periods": sorted(existing.values(), key=lambda f: (f["kind"], f["start"]))}
     validate_public(document)
     previous_path.parent.mkdir(parents=True, exist_ok=True)
     temp = previous_path.with_suffix(".tmp")

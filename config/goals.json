@@ -1,0 +1,16 @@
+{
+  "effective_from": "2027-01-01",
+  "base_month": "2027-01",
+  "monthly_growth_rate": 0.01,
+  "metric": "booked",
+  "source": "Jess supplied January targets and confirmed 1% monthly growth in the dashboard chat on December 8, 2026.",
+  "weekly_basis": "Month of Friday start; supplied weekly targets and total are independently rounded.",
+  "groups": [
+    {"key":"instagram","label":"Instagram","channels":["Instagram"],"month":{"minimum":140,"stretch":360},"week":{"minimum":32,"stretch":83}},
+    {"key":"webinar","label":"Webinar","channels":["Internal Webinar"],"month":{"minimum":120,"stretch":200},"week":{"minimum":28,"stretch":46}},
+    {"key":"youtube","label":"YouTube","channels":["YouTube"],"month":{"minimum":60,"stretch":100},"week":{"minimum":14,"stretch":23}},
+    {"key":"google","label":"Google Ads","channels":["Google Ads"],"month":{"minimum":50,"stretch":70},"week":{"minimum":12,"stretch":16}},
+    {"key":"other","label":"Other channels combined","shared":true,"channels":["Website","Website - OG - Cam","Linkedin","LinkedIn","X","Anthony IG","Anthony X","Anthony LinkedIn","Mike Newsletter","Newsletter","Podcast","Mike Podcast","VP Podcast"],"month":{"minimum":25,"stretch":100},"week":{"minimum":6,"stretch":23}}
+  ],
+  "total":{"month":{"minimum":395,"stretch":830},"week":{"minimum":91,"stretch":192}}
+}

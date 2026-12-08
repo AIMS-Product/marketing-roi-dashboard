@@ -36,6 +36,14 @@ The webinar agency switch changes only that fee and the resulting costs/ROI. It 
 
 ROI is `(contracted revenue - included cost) / included cost`. It is not realized cash or profit ROI. A positive cost and zero revenue gives -100%; zero cost gives undefined ROI. A zero stage count gives undefined unit cost, even if cost is also zero. Confirmed zero cost with a positive stage count gives $0 per result. Unknown-source calls have no allocated channel cost.
 
+## Trends and goals, December 8
+
+Jess supplied January targets and clarified they apply moving forward from January 2027, growing 1% each month. Use the unrounded January baseline times `1.01 ** elapsed_months`, with February as the first increase. The `config/goals.json` plan is included in each public refresh. Do not backfill historical targets into October, November or December 2026. Goal progress is actual booked calls divided by the full selected period target; it is not elapsed-time pacing. Future goal previews have blank actuals and progress, not zero.
+
+Instagram, Webinar, YouTube and Google have individual targets. Website, LinkedIn, X, Anthony channels, newsletter and podcast channels share one combined Other target. Listed aliases map native source names; channels outside this mapping have no individual target. All-marketing actuals include all marketing bookings, including unassigned-source channels. The total target is the supplied all-marketing target. January weekly row targets sum differently from the supplied weekly total because each was rounded independently; preserve the supplied rows and total rather than silently changing them. Weekly growth uses the month of the Friday start.
+
+The separate Trends page compares paired values by native channel. Higher booked/shown/closed counts, revenue and ROI are favorable; lower unit costs are favorable. Spend changes are neutral. ROI changes use percentage points. A zero baseline has no defined relative percentage growth; label a new positive result as New, not infinity. Unknown metrics remain blank. Partial current weeks/months do not receive improvement percentages; historical snapshots retain visible cutoff coverage. Do not present these as cohort conversion rates or invent historical Friday-start weeks from older Monday archives.
+
 ## Update routine
 
 Weekly: Friday morning, report the preceding complete Friday-Thursday period and retain the current week as a separately marked partial view. Monthly: the first morning of the new month, report the preceding calendar month and retain the current month-to-date view.

@@ -2,6 +2,12 @@
 
 Separate, aggregate-only dashboard: https://aims-product.github.io/marketing-roi-dashboard/
 
+Channel comparison and goals: https://aims-product.github.io/marketing-roi-dashboard/trends.html
+
+The Trends view defaults to October versus November, pairing each channel's booked/shown/closed counts, adjacent unit costs, revenue, cost and contracted ROI. Select month-over-month or exact Friday–Thursday week-over-week periods. Partial periods show results without improvement percentages. Comparison CSV retains both periods and changes.
+
+January 2027 booked-call goals are in `config/goals.json`: minimum/stretch monthly totals395/830 and supplied weekly totals91/192. February onward grows 1% compounded per month from the January baseline. Historical 2026 goal percentages remain blank. Other channels have one shared target, never a repeated target for each member channel. The preview shows future targets without invented actuals. Monthly/weekly reporting views continue refreshing daily in the cloud.
+
 The existing MTD and rep dashboards are read-only sources. This repository does not deploy over either one.
 
 ## Refresh

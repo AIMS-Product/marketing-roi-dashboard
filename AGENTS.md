@@ -13,6 +13,8 @@ Never change or publish to `mtd-funnel-dashboard`, `rep-dashboard`, or their dep
 - Actual cash and cash ROI remain unknown unless verified. Revenue here is contracted opportunity value.
 - Costs and zero costs must be dated and confirmed. Never turn missing data into zero. Weekly fixed fees accrue by covered calendar day; monthly reports include the monthly fee.
 - Preserve the November 2026 approved baseline and source receipts when refreshing later periods.
+- January 2027 booked-call goals live in `config/goals.json`, increasing 1% per month from February. Do not apply them to October, November or December 2026. Other channels share one combined target. Preserve the screenshot's independently rounded weekly targets and total.
+- Trends compare selected period activity, not lead cohorts. Partial periods do not receive improvement percentages. ROI changes use percentage points; zero baselines and unknown costs never yield infinite growth.
 
 ## Privacy and publication
 
