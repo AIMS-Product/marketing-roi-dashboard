@@ -23,9 +23,22 @@ class Reporting(unittest.TestCase):
   self.assertIsNone(costs.expense('Instagram',p,self.ledger,{})['cost'])
  def test_pre_confirmation_fees_unknown_not_zero(self):
   p={**self.month,'start':'2026-10-01','cost_end_exclusive':'2026-11-01'}
+  unconfirmed={**self.ledger,'monthly_overrides':{}}
   for channel in ['Website','YouTube','Internal Webinar']:
-   r=costs.expense(channel,p,self.ledger,{})
+   r=costs.expense(channel,p,unconfirmed,{})
    self.assertIsNone(r['cost']);self.assertIsNone(r['fee'])
+ def test_october_confirmed_exceptions(self):
+  p={**self.month,'start':'2026-10-01','cost_end_exclusive':'2026-11-01'}
+  self.assertEqual(costs.expense('Website',p,self.ledger,{})['cost'],0)
+  self.assertEqual(costs.expense('YouTube',p,self.ledger,{})['cost'],5000)
+  self.assertEqual(costs.expense('Instagram',p,self.ledger,{})['cost'],0)
+  for agency in [True,False]:self.assertEqual(costs.expense('Internal Webinar',p,self.ledger,{},agency)['fee'],0)
+ def test_october_agency_scenarios_identical(self):
+  d=json.loads((ROOT/'site/data/dashboard.json').read_text())
+  p=next(x for x in d['periods'] if x['id']=='month:2026-10')
+  a=p['scenarios']['with_agency']['totals'];b=p['scenarios']['without_webinar_agency']['totals']
+  self.assertEqual(a,b);self.assertEqual(a['fee'],5000)
+  self.assertEqual(a['cost'],56898.81);self.assertEqual(a['booked'],223);self.assertEqual(a['shown'],117)
  def test_historical_webinar_ads_only_does_not_require_agency_fee(self):
   p={'start':'2026-10-01','cost_end_exclusive':'2026-10-02','kind':'week'}
   r=costs.expense('Internal Webinar',p,self.ledger,{('2026-10-01','Internal Webinar'):'50'},False)

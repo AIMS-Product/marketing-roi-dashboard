@@ -43,21 +43,19 @@
               "shown": 56,
               "closed": 16,
               "revenue": 113302.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 45435.83,
+              "cost_exact": "45435.83",
               "known_cost": 45435.83,
-              "fee": null,
+              "fee": 0.0,
               "ads": 45435.83,
-              "state": "pending",
-              "pending": [
-                "2026-10 fee confirmation"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
+              "cost_per_booked": 468.41,
+              "cost_per_shown": 811.35,
+              "cost_per_closed": 2839.74,
+              "roi": 149.4,
+              "net": 67866.17
             },
             {
               "channel": "Unknown (Needs Review)",
@@ -104,21 +102,19 @@
               "shown": 17,
               "closed": 8,
               "revenue": 56320.0,
-              "cost": null,
-              "cost_exact": null,
-              "known_cost": 0.0,
-              "fee": null,
+              "cost": 5000.0,
+              "cost_exact": "5000",
+              "known_cost": 5000.0,
+              "fee": 5000.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10 fee confirmation"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
+              "cost_per_booked": 166.67,
+              "cost_per_shown": 294.12,
+              "cost_per_closed": 625.0,
+              "roi": 1026.4,
+              "net": 51320.0
             },
             {
               "channel": "Instagram",
@@ -126,21 +122,19 @@
               "shown": 10,
               "closed": 3,
               "revenue": 23994.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 23994.0
             },
             {
               "channel": "Website",
@@ -148,21 +142,19 @@
               "shown": 9,
               "closed": 1,
               "revenue": 5997.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
-              "fee": null,
+              "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10 fee confirmation"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 5997.0
             },
             {
               "channel": "Meta Ads",
@@ -190,21 +182,19 @@
               "shown": 2,
               "closed": 3,
               "revenue": 21194.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 21194.0
             },
             {
               "channel": "Linkedin",
@@ -212,21 +202,19 @@
               "shown": 1,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "WWWS",
@@ -234,21 +222,19 @@
               "shown": 1,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "GoHighLevel",
@@ -256,21 +242,19 @@
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
+              "cost_per_booked": 0.0,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "VSL",
@@ -278,21 +262,19 @@
               "shown": 0,
               "closed": 1,
               "revenue": 5997.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 5997.0
             },
             {
               "channel": "Anthony IG",
@@ -300,21 +282,19 @@
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             }
           ],
           "totals": {
@@ -323,42 +303,20 @@
             "shown": 117,
             "closed": 35,
             "revenue": 252145.0,
-            "cost": null,
-            "known_cost": 51898.81,
-            "fee": null,
+            "cost": 56898.81,
+            "known_cost": 56898.81,
+            "fee": 5000.0,
             "ads": null,
-            "state": "pending",
-            "pending": [
-              "Internal Webinar",
-              "YouTube",
-              "Instagram",
-              "Website",
-              "LTF - In-House",
-              "Linkedin",
-              "WWWS",
-              "GoHighLevel",
-              "VSL",
-              "Anthony IG"
-            ],
+            "state": "confirmed",
+            "pending": [],
             "fee_kind": "",
-            "cost_per_booked": null,
-            "cost_per_shown": null,
-            "cost_per_closed": null,
-            "roi": null,
-            "net": null
+            "cost_per_booked": 255.15,
+            "cost_per_shown": 486.31,
+            "cost_per_closed": 1625.68,
+            "roi": 343.1,
+            "net": 195246.19
           },
-          "pending_cost_channels": [
-            "Internal Webinar",
-            "YouTube",
-            "Instagram",
-            "Website",
-            "LTF - In-House",
-            "Linkedin",
-            "WWWS",
-            "GoHighLevel",
-            "VSL",
-            "Anthony IG"
-          ]
+          "pending_cost_channels": []
         },
         "without_webinar_agency": {
           "rows": [
@@ -427,21 +385,19 @@
               "shown": 17,
               "closed": 8,
               "revenue": 56320.0,
-              "cost": null,
-              "cost_exact": null,
-              "known_cost": 0.0,
-              "fee": null,
+              "cost": 5000.0,
+              "cost_exact": "5000",
+              "known_cost": 5000.0,
+              "fee": 5000.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10 fee confirmation"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
+              "cost_per_booked": 166.67,
+              "cost_per_shown": 294.12,
+              "cost_per_closed": 625.0,
+              "roi": 1026.4,
+              "net": 51320.0
             },
             {
               "channel": "Instagram",
@@ -449,21 +405,19 @@
               "shown": 10,
               "closed": 3,
               "revenue": 23994.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 23994.0
             },
             {
               "channel": "Website",
@@ -471,21 +425,19 @@
               "shown": 9,
               "closed": 1,
               "revenue": 5997.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
-              "fee": null,
+              "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10 fee confirmation"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 5997.0
             },
             {
               "channel": "Meta Ads",
@@ -513,21 +465,19 @@
               "shown": 2,
               "closed": 3,
               "revenue": 21194.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 21194.0
             },
             {
               "channel": "Linkedin",
@@ -535,21 +485,19 @@
               "shown": 1,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "WWWS",
@@ -557,21 +505,19 @@
               "shown": 1,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
+              "cost_per_booked": 0.0,
+              "cost_per_shown": 0.0,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "GoHighLevel",
@@ -579,21 +525,19 @@
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
-              "cost_per_booked": null,
+              "cost_per_booked": 0.0,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             },
             {
               "channel": "VSL",
@@ -601,21 +545,19 @@
               "shown": 0,
               "closed": 1,
               "revenue": 5997.0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
-              "cost_per_closed": null,
+              "cost_per_closed": 0.0,
               "roi": null,
-              "net": null
+              "net": 5997.0
             },
             {
               "channel": "Anthony IG",
@@ -623,21 +565,19 @@
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": null,
-              "cost_exact": null,
+              "cost": 0.0,
+              "cost_exact": "0",
               "known_cost": 0.0,
               "fee": 0.0,
               "ads": 0.0,
-              "state": "pending",
-              "pending": [
-                "2026-10"
-              ],
+              "state": "confirmed",
+              "pending": [],
               "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": null,
-              "net": null
+              "net": 0.0
             }
           ],
           "totals": {
@@ -646,40 +586,20 @@
             "shown": 117,
             "closed": 35,
             "revenue": 252145.0,
-            "cost": null,
-            "known_cost": 51898.81,
-            "fee": null,
+            "cost": 56898.81,
+            "known_cost": 56898.81,
+            "fee": 5000.0,
             "ads": null,
-            "state": "pending",
-            "pending": [
-              "YouTube",
-              "Instagram",
-              "Website",
-              "LTF - In-House",
-              "Linkedin",
-              "WWWS",
-              "GoHighLevel",
-              "VSL",
-              "Anthony IG"
-            ],
+            "state": "confirmed",
+            "pending": [],
             "fee_kind": "",
-            "cost_per_booked": null,
-            "cost_per_shown": null,
-            "cost_per_closed": null,
-            "roi": null,
-            "net": null
+            "cost_per_booked": 255.15,
+            "cost_per_shown": 486.31,
+            "cost_per_closed": 1625.68,
+            "roi": 343.1,
+            "net": 195246.19
           },
-          "pending_cost_channels": [
-            "YouTube",
-            "Instagram",
-            "Website",
-            "LTF - In-House",
-            "Linkedin",
-            "WWWS",
-            "GoHighLevel",
-            "VSL",
-            "Anthony IG"
-          ]
+          "pending_cost_channels": []
         }
       },
       "fee_basis": "Full monthly fees",

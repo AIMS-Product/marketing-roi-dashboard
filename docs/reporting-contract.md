@@ -26,6 +26,8 @@ No PII, CRM object IDs or source notes may enter the public data. Keep private r
 
 Daily Google and Meta spend is supplied from the website's verified reporting tables. Google maps to Google Ads. Meta campaigns assigned to Webinar map to Internal Webinar; other Meta campaigns map to Meta Ads. Do not charge the same spend to both. Group campaign/day charges and investigate duplicate renamed campaign rows before summing. Missing days remain missing.
 
+October 2026 exceptions confirmed by Jess on December 8: webinar produced in-house with $0 agency fee; website $0; YouTube $5,000; all other organic channels $0. Actual ads remain separately verified. Both webinar fee scenarios are identical for October. These dated overrides do not alter November onward costs.
+
 Confirmed recurring monthly costs from November 2026: webinar agency $7,500; website agency $600; YouTube monthly cost $5,000. November Instagram and the other listed channels have a user-confirmed $0 expense. Those November-only zero confirmations are dated in the ledger. Later unknown costs stay pending rather than becoming zero.
 
 Monthly reports include the full fixed monthly fee, including in a current month-to-date view. Weekly fees are prorated per covered calendar day using each day's month length. Cross-month weeks use the correct daily rate for each month. Google/Meta ad costs always use actual dated spend, not a monthly average.
