@@ -8,6 +8,8 @@ The Trends view defaults to October versus November, pairing each channel's book
 
 January 2027 booked-call goals are in `config/goals.json`: minimum/stretch monthly totals395/830 and supplied weekly totals91/192. February onward grows 1% compounded per month from the January baseline. Historical 2026 goal percentages remain blank. Other channels have one shared target, never a repeated target for each member channel. The preview shows future targets without invented actuals. Monthly/weekly reporting views continue refreshing daily in the cloud.
 
+Click the arrow beside a channel in Report or Trends to expand its UTM breakdown. Webinar groups by UTM content; other channels group by UTM campaign. Scoped booked calls and independently verified closes/revenue are shown. Shown calls, costs and ROI remain at channel level until a scoped UTM split is verified. Child details never add to channel totals or goal progress.
+
 The existing MTD and rep dashboards are read-only sources. This repository does not deploy over either one.
 
 ## Refresh

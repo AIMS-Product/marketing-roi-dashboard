@@ -13,6 +13,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from tools import utms
 
 PACIFIC = ZoneInfo("America/Los_Angeles")
 SHARED = "https://aims-product.github.io/rep-dashboard/shared/"
@@ -114,7 +115,11 @@ def call_rows(data, rules):
         shows = sum(setter.get("showed", 0) for setter in row.get("setters", [])
                     if setter["value"] in labels or setter.get("marketing", 0) > 0 or setter.get("social_dms", 0) > 0)
         output.append({"channel": row["channel"], "booked": row.get("marketing", 0) + row.get("social_dms", 0),
-                       "shown": shows, "closed": 0, "revenue": 0})
+                       "shown": shows, "closed": 0, "revenue": 0,
+                       "utm_field": "utm_content" if row["channel"] == "Internal Webinar" else "utm_campaign",
+                       "utm_breakdown": utms.combine([{"value": d["value"], "booked": d.get("marketing", 0) + d.get("social_dms", 0)} for d in row.get("drilldowns", [])])})
+        if sum(d["booked"] for d in output[-1]["utm_breakdown"]) != output[-1]["booked"]:
+            raise ValueError("Scoped UTM bookings do not reconcile for " + row["channel"])
     if sum(row["booked"] for row in output) != data["totals"]["marketing"] + data["totals"]["social_dms"]:
         raise ValueError("Non-Lane2 source bookings do not reconcile")
     return output
@@ -206,6 +211,8 @@ class CloseReader:
 
 
 def revenue_rows(reader, frame, data, rules):
+    fields_by_name = {r["name"].lower(): r["id"] for r in reader.pages("custom_field/contact/", {"_fields": "id,name"})}
+    utm_fields = {key: fields_by_name[key] for key in ("utm_campaign", "utm_content")}
     first = dt.date.fromisoformat(frame["start"])
     last = dt.date.fromisoformat(frame["cost_end_exclusive"]) - dt.timedelta(days=1)
     fields = "id,lead_id,value,value_currency,date_won,pipeline_name,pipeline_id,user_id"
@@ -236,9 +243,8 @@ def revenue_rows(reader, frame, data, rules):
         lead_fields = ["id", "date_created"] + ["custom." + value for value in rules["lead_fields"].values()]
         lead = reader.get("lead/" + lead_id + "/", {"_fields": ",".join(lead_fields)})
         contacts = []
-        if source_channel(lead, [], rules) == "Unknown (Needs Review)":
-            contact_fields = "id," + ",".join("custom." + value for value in rules["contact_utm_fields"].values())
-            contacts = reader.pages("contact/", {"lead_id": lead_id, "_fields": contact_fields})
+        contact_fields = "id," + ",".join("custom." + value for value in [*rules["contact_utm_fields"].values(), *utm_fields.values()])
+        contacts = reader.pages("contact/", {"lead_id": lead_id, "_fields": contact_fields})
         return lead_id, (lead, contacts)
 
     ids = sorted({row["lead_id"] for row in eligible if row.get("lead_id")})
@@ -276,5 +282,8 @@ def revenue_rows(reader, frame, data, rules):
         row = output.setdefault(channel, {"closed": 0, "revenue": 0})
         row["closed"] += 1
         row["revenue"] += float(opportunity["value"]) / 100
+        field = "utm_content" if channel == "Internal Webinar" else "utm_campaign"
+        value = next((custom(contact, utm_fields[field]) for contact in contacts if custom(contact, utm_fields[field])), "Unattributed")
+        row.setdefault("utm_sales", []).append({"value": utms.label(value), "closed": 1, "revenue": float(opportunity["value"]) / 100})
         counts["retained_wins"] += 1
     return output, counts

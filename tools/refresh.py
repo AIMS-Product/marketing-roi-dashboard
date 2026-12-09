@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from tools import costs, source
+from tools import costs, source, utms
 
 
 def load_key(path):
@@ -61,9 +61,17 @@ def select_periods(current, provenance, months):
 
 def validate_public(document):
     raw = json.dumps(document)
-    for marker in ("lead_id", "opportunity_id", "meeting_id", "contact_id", "created_by", "Authorization", "api_key", "@"):
+    for marker in ("lead_id", "opportunity_id", "meeting_id", "contact_id", "created_by", "Authorization", "api_key"):
         if marker in raw:
             raise ValueError("Private field or identifier in public output: " + marker)
+    def check_strings(value):
+        if isinstance(value, str) and "@" in value and value not in utms.PLACEHOLDERS:
+            raise ValueError("Email or unverified @ value in public output")
+        if isinstance(value, dict):
+            for child in value.values(): check_strings(child)
+        elif isinstance(value, list):
+            for child in value: check_strings(child)
+    check_strings(document)
     for frame in document["periods"]:
         for name, scenario in frame["scenarios"].items():
             rows = scenario["rows"]
@@ -76,6 +84,11 @@ def validate_public(document):
                     raise ValueError("Invalid event count")
             if any(row.get("roi") is not None and row.get("cost") in (None, 0) for row in rows):
                 raise ValueError("ROI cannot be computed without a positive known cost")
+            for row in rows:
+                if "utm_breakdown" in row:
+                    for field in ("booked", "closed", "revenue"):
+                        if abs(sum(d[field] for d in row["utm_breakdown"]) - row[field]) > 0.01:
+                            raise ValueError("Scoped UTM total mismatch: " + field)
         a = frame["scenarios"]["with_agency"]
         b = frame["scenarios"]["without_webinar_agency"]
         for field in ("booked", "shown", "closed", "revenue"):
@@ -122,6 +135,9 @@ def main():
             row = by_channel.setdefault(channel, {"channel": channel, "booked": 0, "shown": 0, "closed": 0, "revenue": 0})
             row.update(result)
         rows = list(by_channel.values())
+        for row in rows:
+            row["utm_field"] = "utm_content" if row["channel"] == "Internal Webinar" else "utm_campaign"
+            row["utm_breakdown"] = utms.combine(row.get("utm_breakdown", []), row.pop("utm_sales", []))
         frame["sales_checked_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
         frame["sales_audit"] = receipt
         frame["revenue_pending"] = receipt["unclassified_setters"] > 0
@@ -143,6 +159,9 @@ def main():
             continue
         rows = [{key: row[key] for key in ("channel", "booked", "shown", "closed", "revenue")}
                 for row in frame["scenarios"]["with_agency"]["rows"]]
+        for row, previous_row in zip(rows, frame["scenarios"]["with_agency"]["rows"]):
+            for key in ("utm_field", "utm_breakdown"):
+                if key in previous_row: row[key] = previous_row[key]
         first = dt.date.fromisoformat(frame["start"])
         last = dt.date.fromisoformat(frame["cost_end_exclusive"])
         required = [(day.isoformat(), channel) for day in costs.dates(first, last) for channel in ledger["ad_channels"]]

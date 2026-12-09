@@ -46,6 +46,12 @@ The separate Trends page compares paired values by native channel. Higher booked
 
 ## Update routine
 
+### Channel UTM dropdowns, December 9
+
+Use the MTD's grouping: webinar `utm_content`, every other channel `utm_campaign`. UTM booked counts come from the published drilldown's Marketing plus Social DM fields, excluding its Lane 2 count. Independently filtered native wins supply UTM closes/revenue from the same contact fields used by MTD. Reconcile every child booked/closed/revenue total to its parent channel. A close can appear without a booking in the same period.
+
+Do not reuse the public MTD drilldown's unpartitioned shown, closed or revenue totals: they can include Lane 2. Native revenue is filtered before grouping. Scoped shown counts and verified UTM-level spend are unavailable, so those metrics remain at channel level rather than being allocated or guessed. UTM values render as text; redact emails, private CRM identifiers and credential-like values. Retain safe numeric campaign IDs and literal tracking placeholders. Disclosure rows are details, never extra contributions to totals or goal progress.
+
 Weekly: Friday morning, report the preceding complete Friday-Thursday period and retain the current week as a separately marked partial view. Monthly: the first morning of the new month, report the preceding calendar month and retain the current month-to-date view.
 
 Daily refresh added December 8: run at 09:30 America/New_York every day, refreshing the same calendar-month and exact Friday–Thursday views. This replaces the Friday-only trigger; Friday is still included. The first-day 09:45 monthly trigger remains. Refresh cadence and reporting date windows are independent. Spend history now starts October 1, 2026. Unconfirmed historical fees remain pending, never zero.
