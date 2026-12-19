@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Marketing channel ROI",
   "reporting_timezone": "America/Los_Angeles",
-  "updated_at": "2026-12-18T14:33:24.733783+00:00",
+  "updated_at": "2026-12-19T14:33:13.830723+00:00",
   "default_period": "month:2026-11",
   "costs_confirmed_at": "2026-12-08",
   "goals": {
@@ -132,7 +132,7 @@
         "rules_version": "booked_calls.v2.7-explicit-eduardo-tara-pearl-title-map-20261031",
         "basis": "Pinned historical MTD archive"
       },
-      "sales_checked_at": "2026-12-18T14:33:17.643818+00:00",
+      "sales_checked_at": "2026-12-19T14:33:02.328928+00:00",
       "sales_audit": {
         "source_wins": 63,
         "wescale_excluded": 4,
@@ -1591,7 +1591,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "month:2026-11",
@@ -1610,7 +1610,7 @@
         "cutoff": "2026-11-30T21:30:11.022068-08:00",
         "rules_version": "booked_calls.v2.18-verified-vp-reassignment"
       },
-      "sales_checked_at": "2026-12-18T14:33:20.787587+00:00",
+      "sales_checked_at": "2026-12-19T14:33:07.201518+00:00",
       "sales_audit": {
         "source_wins": 46,
         "wescale_excluded": 18,
@@ -3143,7 +3143,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "month:2026-12",
@@ -3153,23 +3153,23 @@
       "end_exclusive": "2027-01-01",
       "cost_end_exclusive": "2026-12-19",
       "status": "to_date",
-      "source_cutoff": "2026-12-18T06:00:02.507996-08:00",
+      "source_cutoff": "2026-12-18T12:30:01.971670-08:00",
       "source": {
-        "release_id": "a2db2436c230b2020348bbbf",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd.json",
-        "checksum": "78ba72db30158c48a4127ebfd578598ab83462e43107166a351d739676861a9c",
-        "cutoff": "2026-12-18T06:00:02.507996-08:00",
+        "release_id": "eec31e4b8feae8d4cf7f4f0e",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd.json",
+        "checksum": "efa19107be180d02523eec3669202d3ddd6939b29ef2c29e29c824a70e201ef8",
+        "cutoff": "2026-12-18T12:30:01.971670-08:00",
         "rules_version": "booked_calls.v2.22-verified-shared-social-dm"
       },
-      "sales_checked_at": "2026-12-18T14:33:23.970350+00:00",
+      "sales_checked_at": "2026-12-19T14:33:12.375711+00:00",
       "sales_audit": {
-        "source_wins": 42,
-        "wescale_excluded": 12,
+        "source_wins": 44,
+        "wescale_excluded": 13,
         "lane2_excluded": 19,
         "non_usd_excluded": 0,
         "unclassified_setters": 0,
-        "retained_wins": 11
+        "retained_wins": 12
       },
       "revenue_pending": false,
       "scenarios": {
@@ -3250,33 +3250,108 @@
                   "revenue": 0
                 }
               ],
-              "cost": 21567.46,
-              "cost_exact": "21567.46",
-              "known_cost": 21567.46,
+              "cost": 21576.38,
+              "cost_exact": "21576.38",
+              "known_cost": 21576.38,
               "fee": 7500.0,
-              "ads": 14067.46,
+              "ads": 14076.38,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": 513.51,
-              "cost_per_shown": 898.64,
+              "cost_per_booked": 513.72,
+              "cost_per_shown": 899.02,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -21567.46
+              "net": -21576.38
+            },
+            {
+              "channel": "Google Ads",
+              "booked": 20,
+              "shown": 12,
+              "closed": 3,
+              "revenue": 17991.0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "23805931083",
+                  "booked": 19,
+                  "closed": 2,
+                  "revenue": 11994.0
+                },
+                {
+                  "value": "23815771816",
+                  "booked": 1,
+                  "closed": 1,
+                  "revenue": 5997.0
+                }
+              ],
+              "cost": 4740.7,
+              "cost_exact": "4740.698762",
+              "known_cost": 4740.7,
+              "fee": 0.0,
+              "ads": 4740.7,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": 237.03,
+              "cost_per_shown": 395.06,
+              "cost_per_closed": 1580.23,
+              "roi": 279.5,
+              "net": 13250.3
+            },
+            {
+              "channel": "Unknown (Needs Review)",
+              "booked": 6,
+              "shown": 3,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "Unattributed",
+                  "booked": 4,
+                  "closed": 0,
+                  "revenue": 0
+                },
+                {
+                  "value": "_____",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                },
+                {
+                  "value": "wescale",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                }
+              ],
+              "cost": null,
+              "known_cost": 0,
+              "fee": null,
+              "ads": null,
+              "state": "unallocated",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": null,
+              "net": null
             },
             {
               "channel": "YouTube",
-              "booked": 12,
+              "booked": 11,
               "shown": 7,
-              "closed": 1,
-              "revenue": 5997.0,
+              "closed": 2,
+              "revenue": 14994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "best-contract-vending",
                   "booked": 2,
-                  "closed": 0,
-                  "revenue": 0
+                  "closed": 1,
+                  "revenue": 8997.0
                 },
                 {
                   "value": "youtube-home",
@@ -3325,12 +3400,6 @@
                   "booked": 1,
                   "closed": 0,
                   "revenue": 0
-                },
-                {
-                  "value": "vending-tier-list",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
                 }
               ],
               "cost": 5000.0,
@@ -3341,88 +3410,11 @@
               "state": "confirmed",
               "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": 416.67,
+              "cost_per_booked": 454.55,
               "cost_per_shown": 714.29,
-              "cost_per_closed": 5000.0,
-              "roi": 19.9,
-              "net": 997.0
-            },
-            {
-              "channel": "Google Ads",
-              "booked": 19,
-              "shown": 12,
-              "closed": 3,
-              "revenue": 17991.0,
-              "utm_field": "utm_campaign",
-              "utm_breakdown": [
-                {
-                  "value": "23805931083",
-                  "booked": 18,
-                  "closed": 2,
-                  "revenue": 11994.0
-                },
-                {
-                  "value": "23815771816",
-                  "booked": 1,
-                  "closed": 1,
-                  "revenue": 5997.0
-                }
-              ],
-              "cost": null,
-              "cost_exact": null,
-              "known_cost": 4286.11,
-              "fee": 0.0,
-              "ads": 4286.11,
-              "state": "pending",
-              "pending": [
-                "2026-12-18"
-              ],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
-            },
-            {
-              "channel": "Unknown (Needs Review)",
-              "booked": 6,
-              "shown": 3,
-              "closed": 1,
-              "revenue": 5997.0,
-              "utm_field": "utm_campaign",
-              "utm_breakdown": [
-                {
-                  "value": "Unattributed",
-                  "booked": 4,
-                  "closed": 1,
-                  "revenue": 5997.0
-                },
-                {
-                  "value": "_____",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                },
-                {
-                  "value": "wescale",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                }
-              ],
-              "cost": null,
-              "known_cost": 0,
-              "fee": null,
-              "ads": null,
-              "state": "unallocated",
-              "pending": [],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
+              "cost_per_closed": 2500.0,
+              "roi": 199.9,
+              "net": 9994.0
             },
             {
               "channel": "Instagram",
@@ -3494,33 +3486,33 @@
                   "revenue": 0
                 }
               ],
-              "cost": 1583.5,
-              "cost_exact": "1583.50",
-              "known_cost": 1583.5,
+              "cost": 1585.25,
+              "cost_exact": "1585.25",
+              "known_cost": 1585.25,
               "fee": 0.0,
-              "ads": 1583.5,
+              "ads": 1585.25,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "",
-              "cost_per_booked": 791.75,
-              "cost_per_shown": 1583.5,
+              "cost_per_booked": 792.63,
+              "cost_per_shown": 1585.25,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -1583.5
+              "net": -1585.25
             },
             {
               "channel": "Website",
               "booked": 5,
               "shown": 5,
-              "closed": 2,
-              "revenue": 26997.0,
+              "closed": 3,
+              "revenue": 32994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 4,
-                  "closed": 1,
-                  "revenue": 21000.0
+                  "closed": 2,
+                  "revenue": 26997.0
                 },
                 {
                   "value": "apply_now",
@@ -3539,9 +3531,9 @@
               "fee_kind": "agency",
               "cost_per_booked": 120.0,
               "cost_per_shown": 120.0,
-              "cost_per_closed": 300.0,
-              "roi": 4399.5,
-              "net": 26397.0
+              "cost_per_closed": 200.0,
+              "roi": 5399.0,
+              "net": 32394.0
             },
             {
               "channel": "Mike Newsletter",
@@ -3753,15 +3745,14 @@
             "channel": "Total",
             "booked": 95,
             "shown": 65,
-            "closed": 11,
-            "revenue": 77073.0,
+            "closed": 12,
+            "revenue": 86070.0,
             "cost": null,
-            "known_cost": 33037.07,
+            "known_cost": 33502.33,
             "fee": 13100.0,
             "ads": null,
             "state": "pending",
             "pending": [
-              "Google Ads",
               "Instagram",
               "Mike Newsletter",
               "Reactivation Email",
@@ -3780,7 +3771,6 @@
             "net": null
           },
           "pending_cost_channels": [
-            "Google Ads",
             "Instagram",
             "Mike Newsletter",
             "Reactivation Email",
@@ -3869,33 +3859,108 @@
                   "revenue": 0
                 }
               ],
-              "cost": 14067.46,
-              "cost_exact": "14067.46",
-              "known_cost": 14067.46,
+              "cost": 14076.38,
+              "cost_exact": "14076.38",
+              "known_cost": 14076.38,
               "fee": 0.0,
-              "ads": 14067.46,
+              "ads": 14076.38,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": 334.94,
-              "cost_per_shown": 586.14,
+              "cost_per_booked": 335.15,
+              "cost_per_shown": 586.52,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -14067.46
+              "net": -14076.38
+            },
+            {
+              "channel": "Google Ads",
+              "booked": 20,
+              "shown": 12,
+              "closed": 3,
+              "revenue": 17991.0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "23805931083",
+                  "booked": 19,
+                  "closed": 2,
+                  "revenue": 11994.0
+                },
+                {
+                  "value": "23815771816",
+                  "booked": 1,
+                  "closed": 1,
+                  "revenue": 5997.0
+                }
+              ],
+              "cost": 4740.7,
+              "cost_exact": "4740.698762",
+              "known_cost": 4740.7,
+              "fee": 0.0,
+              "ads": 4740.7,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": 237.03,
+              "cost_per_shown": 395.06,
+              "cost_per_closed": 1580.23,
+              "roi": 279.5,
+              "net": 13250.3
+            },
+            {
+              "channel": "Unknown (Needs Review)",
+              "booked": 6,
+              "shown": 3,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "Unattributed",
+                  "booked": 4,
+                  "closed": 0,
+                  "revenue": 0
+                },
+                {
+                  "value": "_____",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                },
+                {
+                  "value": "wescale",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                }
+              ],
+              "cost": null,
+              "known_cost": 0,
+              "fee": null,
+              "ads": null,
+              "state": "unallocated",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": null,
+              "net": null
             },
             {
               "channel": "YouTube",
-              "booked": 12,
+              "booked": 11,
               "shown": 7,
-              "closed": 1,
-              "revenue": 5997.0,
+              "closed": 2,
+              "revenue": 14994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "best-contract-vending",
                   "booked": 2,
-                  "closed": 0,
-                  "revenue": 0
+                  "closed": 1,
+                  "revenue": 8997.0
                 },
                 {
                   "value": "youtube-home",
@@ -3944,12 +4009,6 @@
                   "booked": 1,
                   "closed": 0,
                   "revenue": 0
-                },
-                {
-                  "value": "vending-tier-list",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
                 }
               ],
               "cost": 5000.0,
@@ -3960,88 +4019,11 @@
               "state": "confirmed",
               "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": 416.67,
+              "cost_per_booked": 454.55,
               "cost_per_shown": 714.29,
-              "cost_per_closed": 5000.0,
-              "roi": 19.9,
-              "net": 997.0
-            },
-            {
-              "channel": "Google Ads",
-              "booked": 19,
-              "shown": 12,
-              "closed": 3,
-              "revenue": 17991.0,
-              "utm_field": "utm_campaign",
-              "utm_breakdown": [
-                {
-                  "value": "23805931083",
-                  "booked": 18,
-                  "closed": 2,
-                  "revenue": 11994.0
-                },
-                {
-                  "value": "23815771816",
-                  "booked": 1,
-                  "closed": 1,
-                  "revenue": 5997.0
-                }
-              ],
-              "cost": null,
-              "cost_exact": null,
-              "known_cost": 4286.11,
-              "fee": 0.0,
-              "ads": 4286.11,
-              "state": "pending",
-              "pending": [
-                "2026-12-18"
-              ],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
-            },
-            {
-              "channel": "Unknown (Needs Review)",
-              "booked": 6,
-              "shown": 3,
-              "closed": 1,
-              "revenue": 5997.0,
-              "utm_field": "utm_campaign",
-              "utm_breakdown": [
-                {
-                  "value": "Unattributed",
-                  "booked": 4,
-                  "closed": 1,
-                  "revenue": 5997.0
-                },
-                {
-                  "value": "_____",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                },
-                {
-                  "value": "wescale",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                }
-              ],
-              "cost": null,
-              "known_cost": 0,
-              "fee": null,
-              "ads": null,
-              "state": "unallocated",
-              "pending": [],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": null,
-              "net": null
+              "cost_per_closed": 2500.0,
+              "roi": 199.9,
+              "net": 9994.0
             },
             {
               "channel": "Instagram",
@@ -4113,33 +4095,33 @@
                   "revenue": 0
                 }
               ],
-              "cost": 1583.5,
-              "cost_exact": "1583.50",
-              "known_cost": 1583.5,
+              "cost": 1585.25,
+              "cost_exact": "1585.25",
+              "known_cost": 1585.25,
               "fee": 0.0,
-              "ads": 1583.5,
+              "ads": 1585.25,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "",
-              "cost_per_booked": 791.75,
-              "cost_per_shown": 1583.5,
+              "cost_per_booked": 792.63,
+              "cost_per_shown": 1585.25,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -1583.5
+              "net": -1585.25
             },
             {
               "channel": "Website",
               "booked": 5,
               "shown": 5,
-              "closed": 2,
-              "revenue": 26997.0,
+              "closed": 3,
+              "revenue": 32994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 4,
-                  "closed": 1,
-                  "revenue": 21000.0
+                  "closed": 2,
+                  "revenue": 26997.0
                 },
                 {
                   "value": "apply_now",
@@ -4158,9 +4140,9 @@
               "fee_kind": "agency",
               "cost_per_booked": 120.0,
               "cost_per_shown": 120.0,
-              "cost_per_closed": 300.0,
-              "roi": 4399.5,
-              "net": 26397.0
+              "cost_per_closed": 200.0,
+              "roi": 5399.0,
+              "net": 32394.0
             },
             {
               "channel": "Mike Newsletter",
@@ -4372,15 +4354,14 @@
             "channel": "Total",
             "booked": 95,
             "shown": 65,
-            "closed": 11,
-            "revenue": 77073.0,
+            "closed": 12,
+            "revenue": 86070.0,
             "cost": null,
-            "known_cost": 25537.07,
+            "known_cost": 26002.33,
             "fee": 5600.0,
             "ads": null,
             "state": "pending",
             "pending": [
-              "Google Ads",
               "Instagram",
               "Mike Newsletter",
               "Reactivation Email",
@@ -4399,7 +4380,6 @@
             "net": null
           },
           "pending_cost_channels": [
-            "Google Ads",
             "Instagram",
             "Mike Newsletter",
             "Reactivation Email",
@@ -4413,7 +4393,7 @@
         }
       },
       "fee_basis": "Full monthly fees",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "week:2026-11-27",
@@ -5393,7 +5373,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "week:2026-12-04",
@@ -6319,7 +6299,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "week:2026-12-11",
@@ -6331,14 +6311,14 @@
       "status": "complete",
       "source_cutoff": "2026-12-18T00:00:00-08:00",
       "source": {
-        "release_id": "a2db2436c230b2020348bbbf",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd-week-2026-12-11.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd.json",
-        "checksum": "78ba72db30158c48a4127ebfd578598ab83462e43107166a351d739676861a9c",
-        "cutoff": "2026-12-18T06:00:02.507996-08:00",
+        "release_id": "eec31e4b8feae8d4cf7f4f0e",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd-week-2026-12-11.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd.json",
+        "checksum": "efa19107be180d02523eec3669202d3ddd6939b29ef2c29e29c824a70e201ef8",
+        "cutoff": "2026-12-18T12:30:01.971670-08:00",
         "rules_version": "booked_calls.v2.22-verified-shared-social-dm"
       },
-      "sales_checked_at": "2026-12-18T14:33:24.562061+00:00",
+      "sales_checked_at": "2026-12-19T14:33:13.496071+00:00",
       "sales_audit": {
         "source_wins": 20,
         "wescale_excluded": 4,
@@ -6396,23 +6376,23 @@
                   "revenue": 0
                 }
               ],
-              "cost": 4869.33,
-              "cost_exact": "4869.328387096774193548387097",
-              "known_cost": 4869.33,
+              "cost": 4869.43,
+              "cost_exact": "4869.428387096774193548387097",
+              "known_cost": 4869.43,
               "fee": 1693.55,
-              "ads": 3175.78,
+              "ads": 3175.88,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": 811.55,
-              "cost_per_shown": 1217.33,
+              "cost_per_booked": 811.57,
+              "cost_per_shown": 1217.36,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -4869.33
+              "net": -4869.43
             },
             {
               "channel": "YouTube",
-              "booked": 7,
+              "booked": 6,
               "shown": 5,
               "closed": 1,
               "revenue": 5997.0,
@@ -6455,12 +6435,6 @@
                   "revenue": 0
                 },
                 {
-                  "value": "vending-tier-list",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                },
-                {
                   "value": "seriously-please-watch",
                   "booked": 0,
                   "closed": 1,
@@ -6475,7 +6449,7 @@
               "state": "confirmed",
               "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": 161.29,
+              "cost_per_booked": 188.17,
               "cost_per_shown": 225.81,
               "cost_per_closed": 1129.03,
               "roi": 431.2,
@@ -6496,19 +6470,19 @@
                   "revenue": 5997.0
                 }
               ],
-              "cost": 2237.5,
-              "cost_exact": "2237.496392",
-              "known_cost": 2237.5,
+              "cost": 2269.74,
+              "cost_exact": "2269.736392",
+              "known_cost": 2269.74,
               "fee": 0.0,
-              "ads": 2237.5,
+              "ads": 2269.74,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "",
-              "cost_per_booked": 319.64,
-              "cost_per_shown": 559.37,
-              "cost_per_closed": 2237.5,
-              "roi": 168.0,
-              "net": 3759.5
+              "cost_per_booked": 324.25,
+              "cost_per_shown": 567.43,
+              "cost_per_closed": 2269.74,
+              "roi": 164.2,
+              "net": 3727.26
             },
             {
               "channel": "Instagram",
@@ -6569,15 +6543,15 @@
               "channel": "Unknown (Needs Review)",
               "booked": 3,
               "shown": 1,
-              "closed": 1,
-              "revenue": 5997.0,
+              "closed": 0,
+              "revenue": 0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 3,
-                  "closed": 1,
-                  "revenue": 5997.0
+                  "closed": 0,
+                  "revenue": 0
                 }
               ],
               "cost": null,
@@ -6626,15 +6600,15 @@
               "channel": "Website",
               "booked": 2,
               "shown": 2,
-              "closed": 2,
-              "revenue": 26997.0,
+              "closed": 3,
+              "revenue": 32994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 2,
-                  "closed": 1,
-                  "revenue": 21000.0
+                  "closed": 2,
+                  "revenue": 26997.0
                 },
                 {
                   "value": "apply_now",
@@ -6653,9 +6627,9 @@
               "fee_kind": "agency",
               "cost_per_booked": 67.74,
               "cost_per_shown": 67.74,
-              "cost_per_closed": 67.74,
-              "roi": 19826.9,
-              "net": 26861.52
+              "cost_per_closed": 45.16,
+              "roi": 24253.4,
+              "net": 32858.52
             },
             {
               "channel": "Mike Newsletter",
@@ -6739,12 +6713,12 @@
           ],
           "totals": {
             "channel": "Total",
-            "booked": 32,
+            "booked": 31,
             "shown": 19,
             "closed": 7,
             "revenue": 53085.0,
             "cost": null,
-            "known_cost": 8568.64,
+            "known_cost": 8600.98,
             "fee": 2958.06,
             "ads": null,
             "state": "pending",
@@ -6815,23 +6789,23 @@
                   "revenue": 0
                 }
               ],
-              "cost": 3175.78,
-              "cost_exact": "3175.78",
-              "known_cost": 3175.78,
+              "cost": 3175.88,
+              "cost_exact": "3175.88",
+              "known_cost": 3175.88,
               "fee": 0.0,
-              "ads": 3175.78,
+              "ads": 3175.88,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
-              "cost_per_booked": 529.3,
-              "cost_per_shown": 793.95,
+              "cost_per_booked": 529.31,
+              "cost_per_shown": 793.97,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -3175.78
+              "net": -3175.88
             },
             {
               "channel": "YouTube",
-              "booked": 7,
+              "booked": 6,
               "shown": 5,
               "closed": 1,
               "revenue": 5997.0,
@@ -6874,12 +6848,6 @@
                   "revenue": 0
                 },
                 {
-                  "value": "vending-tier-list",
-                  "booked": 1,
-                  "closed": 0,
-                  "revenue": 0
-                },
-                {
                   "value": "seriously-please-watch",
                   "booked": 0,
                   "closed": 1,
@@ -6894,7 +6862,7 @@
               "state": "confirmed",
               "pending": [],
               "fee_kind": "monthly cost",
-              "cost_per_booked": 161.29,
+              "cost_per_booked": 188.17,
               "cost_per_shown": 225.81,
               "cost_per_closed": 1129.03,
               "roi": 431.2,
@@ -6915,19 +6883,19 @@
                   "revenue": 5997.0
                 }
               ],
-              "cost": 2237.5,
-              "cost_exact": "2237.496392",
-              "known_cost": 2237.5,
+              "cost": 2269.74,
+              "cost_exact": "2269.736392",
+              "known_cost": 2269.74,
               "fee": 0.0,
-              "ads": 2237.5,
+              "ads": 2269.74,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "",
-              "cost_per_booked": 319.64,
-              "cost_per_shown": 559.37,
-              "cost_per_closed": 2237.5,
-              "roi": 168.0,
-              "net": 3759.5
+              "cost_per_booked": 324.25,
+              "cost_per_shown": 567.43,
+              "cost_per_closed": 2269.74,
+              "roi": 164.2,
+              "net": 3727.26
             },
             {
               "channel": "Instagram",
@@ -6988,15 +6956,15 @@
               "channel": "Unknown (Needs Review)",
               "booked": 3,
               "shown": 1,
-              "closed": 1,
-              "revenue": 5997.0,
+              "closed": 0,
+              "revenue": 0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 3,
-                  "closed": 1,
-                  "revenue": 5997.0
+                  "closed": 0,
+                  "revenue": 0
                 }
               ],
               "cost": null,
@@ -7045,15 +7013,15 @@
               "channel": "Website",
               "booked": 2,
               "shown": 2,
-              "closed": 2,
-              "revenue": 26997.0,
+              "closed": 3,
+              "revenue": 32994.0,
               "utm_field": "utm_campaign",
               "utm_breakdown": [
                 {
                   "value": "Unattributed",
                   "booked": 2,
-                  "closed": 1,
-                  "revenue": 21000.0
+                  "closed": 2,
+                  "revenue": 26997.0
                 },
                 {
                   "value": "apply_now",
@@ -7072,9 +7040,9 @@
               "fee_kind": "agency",
               "cost_per_booked": 67.74,
               "cost_per_shown": 67.74,
-              "cost_per_closed": 67.74,
-              "roi": 19826.9,
-              "net": 26861.52
+              "cost_per_closed": 45.16,
+              "roi": 24253.4,
+              "net": 32858.52
             },
             {
               "channel": "Mike Newsletter",
@@ -7158,12 +7126,12 @@
           ],
           "totals": {
             "channel": "Total",
-            "booked": 32,
+            "booked": 31,
             "shown": 19,
             "closed": 7,
             "revenue": 53085.0,
             "cost": null,
-            "known_cost": 6875.09,
+            "known_cost": 6907.43,
             "fee": 1264.51,
             "ads": null,
             "state": "pending",
@@ -7189,7 +7157,7 @@
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     },
     {
       "id": "week:2026-12-18",
@@ -7199,29 +7167,58 @@
       "end_exclusive": "2026-12-25",
       "cost_end_exclusive": "2026-12-19",
       "status": "to_date",
-      "source_cutoff": "2026-12-18T06:00:02.507996-08:00",
+      "source_cutoff": "2026-12-18T12:30:01.971670-08:00",
       "source": {
-        "release_id": "a2db2436c230b2020348bbbf",
-        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd-week-2026-12-18.html",
-        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/a2db2436c230b2020348bbbf/mtd.json",
-        "checksum": "78ba72db30158c48a4127ebfd578598ab83462e43107166a351d739676861a9c",
-        "cutoff": "2026-12-18T06:00:02.507996-08:00",
+        "release_id": "eec31e4b8feae8d4cf7f4f0e",
+        "url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd-week-2026-12-18.html",
+        "data_url": "https://aims-product.github.io/rep-dashboard/shared/releases/eec31e4b8feae8d4cf7f4f0e/mtd.json",
+        "checksum": "efa19107be180d02523eec3669202d3ddd6939b29ef2c29e29c824a70e201ef8",
+        "cutoff": "2026-12-18T12:30:01.971670-08:00",
         "rules_version": "booked_calls.v2.22-verified-shared-social-dm"
       },
-      "sales_checked_at": "2026-12-18T14:33:24.731723+00:00",
+      "sales_checked_at": "2026-12-19T14:33:13.827488+00:00",
       "sales_audit": {
-        "source_wins": 0,
-        "wescale_excluded": 0,
+        "source_wins": 2,
+        "wescale_excluded": 1,
         "lane2_excluded": 0,
         "non_usd_excluded": 0,
         "unclassified_setters": 0,
-        "retained_wins": 0
+        "retained_wins": 1
       },
       "revenue_pending": false,
       "scenarios": {
         "with_agency": {
           "rows": [
             {
+              "channel": "Google Ads",
+              "booked": 1,
+              "shown": 0,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "23805931083",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                }
+              ],
+              "cost": 422.35,
+              "cost_exact": "422.349607",
+              "known_cost": 422.35,
+              "fee": 0.0,
+              "ads": 422.35,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": 422.35,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": -100.0,
+              "net": -422.35
+            },
+            {
               "channel": "Internal Webinar",
               "booked": 0,
               "shown": 0,
@@ -7229,11 +7226,11 @@
               "revenue": 0,
               "utm_field": "utm_content",
               "utm_breakdown": [],
-              "cost": 242.26,
-              "cost_exact": "242.2554838709677419354838710",
-              "known_cost": 242.26,
+              "cost": 251.08,
+              "cost_exact": "251.0754838709677419354838710",
+              "known_cost": 251.08,
               "fee": 241.94,
-              "ads": 0.32,
+              "ads": 9.14,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
@@ -7241,14 +7238,66 @@
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -242.26
+              "net": -251.08
             },
             {
-              "channel": "Google Ads",
+              "channel": "Unknown (Needs Review)",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
+              "cost": null,
+              "known_cost": 0,
+              "fee": null,
+              "ads": null,
+              "state": "unallocated",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": null,
+              "net": null
+            },
+            {
+              "channel": "YouTube",
+              "booked": 0,
+              "shown": 0,
+              "closed": 1,
+              "revenue": 8997.0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "best-contract-vending",
+                  "booked": 0,
+                  "closed": 1,
+                  "revenue": 8997.0
+                }
+              ],
+              "cost": 161.29,
+              "cost_exact": "161.2903225806451612903225806",
+              "known_cost": 161.29,
+              "fee": 161.29,
+              "ads": 0.0,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "monthly cost",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": 161.29,
+              "roi": 5478.2,
+              "net": 8835.71
+            },
+            {
+              "channel": "Instagram",
+              "booked": 0,
+              "shown": 0,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
               "cost": null,
               "cost_exact": null,
               "known_cost": 0.0,
@@ -7256,7 +7305,7 @@
               "ads": 0.0,
               "state": "pending",
               "pending": [
-                "2026-12-18"
+                "2026-12"
               ],
               "fee_kind": "",
               "cost_per_booked": null,
@@ -7266,31 +7315,13 @@
               "net": null
             },
             {
-              "channel": "Meta Ads",
-              "booked": 0,
-              "shown": 0,
-              "closed": 0,
-              "revenue": 0,
-              "cost": 0.17,
-              "cost_exact": "0.17",
-              "known_cost": 0.17,
-              "fee": 0.0,
-              "ads": 0.17,
-              "state": "confirmed",
-              "pending": [],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": -100.0,
-              "net": -0.17
-            },
-            {
               "channel": "Website",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
               "cost": 19.35,
               "cost_exact": "19.35483870967741935483870968",
               "known_cost": 19.35,
@@ -7306,39 +7337,39 @@
               "net": -19.35
             },
             {
-              "channel": "YouTube",
+              "channel": "Meta Ads",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": 161.29,
-              "cost_exact": "161.2903225806451612903225806",
-              "known_cost": 161.29,
-              "fee": 161.29,
-              "ads": 0.0,
+              "cost": 1.92,
+              "cost_exact": "1.92",
+              "known_cost": 1.92,
+              "fee": 0.0,
+              "ads": 1.92,
               "state": "confirmed",
               "pending": [],
-              "fee_kind": "monthly cost",
+              "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -161.29
+              "net": -1.92
             }
           ],
           "totals": {
             "channel": "Total",
-            "booked": 0,
+            "booked": 1,
             "shown": 0,
-            "closed": 0,
-            "revenue": 0.0,
+            "closed": 1,
+            "revenue": 8997.0,
             "cost": null,
-            "known_cost": 423.07,
+            "known_cost": 855.99,
             "fee": 422.58,
             "ads": null,
             "state": "pending",
             "pending": [
-              "Google Ads"
+              "Instagram"
             ],
             "fee_kind": "",
             "cost_per_booked": null,
@@ -7348,12 +7379,41 @@
             "net": null
           },
           "pending_cost_channels": [
-            "Google Ads"
+            "Instagram"
           ]
         },
         "without_webinar_agency": {
           "rows": [
             {
+              "channel": "Google Ads",
+              "booked": 1,
+              "shown": 0,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "23805931083",
+                  "booked": 1,
+                  "closed": 0,
+                  "revenue": 0
+                }
+              ],
+              "cost": 422.35,
+              "cost_exact": "422.349607",
+              "known_cost": 422.35,
+              "fee": 0.0,
+              "ads": 422.35,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": 422.35,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": -100.0,
+              "net": -422.35
+            },
+            {
               "channel": "Internal Webinar",
               "booked": 0,
               "shown": 0,
@@ -7361,11 +7421,11 @@
               "revenue": 0,
               "utm_field": "utm_content",
               "utm_breakdown": [],
-              "cost": 0.32,
-              "cost_exact": "0.32",
-              "known_cost": 0.32,
+              "cost": 9.14,
+              "cost_exact": "9.14",
+              "known_cost": 9.14,
               "fee": 0.0,
-              "ads": 0.32,
+              "ads": 9.14,
               "state": "confirmed",
               "pending": [],
               "fee_kind": "agency",
@@ -7373,14 +7433,66 @@
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -0.32
+              "net": -9.14
             },
             {
-              "channel": "Google Ads",
+              "channel": "Unknown (Needs Review)",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
+              "cost": null,
+              "known_cost": 0,
+              "fee": null,
+              "ads": null,
+              "state": "unallocated",
+              "pending": [],
+              "fee_kind": "",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": null,
+              "roi": null,
+              "net": null
+            },
+            {
+              "channel": "YouTube",
+              "booked": 0,
+              "shown": 0,
+              "closed": 1,
+              "revenue": 8997.0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [
+                {
+                  "value": "best-contract-vending",
+                  "booked": 0,
+                  "closed": 1,
+                  "revenue": 8997.0
+                }
+              ],
+              "cost": 161.29,
+              "cost_exact": "161.2903225806451612903225806",
+              "known_cost": 161.29,
+              "fee": 161.29,
+              "ads": 0.0,
+              "state": "confirmed",
+              "pending": [],
+              "fee_kind": "monthly cost",
+              "cost_per_booked": null,
+              "cost_per_shown": null,
+              "cost_per_closed": 161.29,
+              "roi": 5478.2,
+              "net": 8835.71
+            },
+            {
+              "channel": "Instagram",
+              "booked": 0,
+              "shown": 0,
+              "closed": 0,
+              "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
               "cost": null,
               "cost_exact": null,
               "known_cost": 0.0,
@@ -7388,7 +7500,7 @@
               "ads": 0.0,
               "state": "pending",
               "pending": [
-                "2026-12-18"
+                "2026-12"
               ],
               "fee_kind": "",
               "cost_per_booked": null,
@@ -7398,31 +7510,13 @@
               "net": null
             },
             {
-              "channel": "Meta Ads",
-              "booked": 0,
-              "shown": 0,
-              "closed": 0,
-              "revenue": 0,
-              "cost": 0.17,
-              "cost_exact": "0.17",
-              "known_cost": 0.17,
-              "fee": 0.0,
-              "ads": 0.17,
-              "state": "confirmed",
-              "pending": [],
-              "fee_kind": "",
-              "cost_per_booked": null,
-              "cost_per_shown": null,
-              "cost_per_closed": null,
-              "roi": -100.0,
-              "net": -0.17
-            },
-            {
               "channel": "Website",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
+              "utm_field": "utm_campaign",
+              "utm_breakdown": [],
               "cost": 19.35,
               "cost_exact": "19.35483870967741935483870968",
               "known_cost": 19.35,
@@ -7438,39 +7532,39 @@
               "net": -19.35
             },
             {
-              "channel": "YouTube",
+              "channel": "Meta Ads",
               "booked": 0,
               "shown": 0,
               "closed": 0,
               "revenue": 0,
-              "cost": 161.29,
-              "cost_exact": "161.2903225806451612903225806",
-              "known_cost": 161.29,
-              "fee": 161.29,
-              "ads": 0.0,
+              "cost": 1.92,
+              "cost_exact": "1.92",
+              "known_cost": 1.92,
+              "fee": 0.0,
+              "ads": 1.92,
               "state": "confirmed",
               "pending": [],
-              "fee_kind": "monthly cost",
+              "fee_kind": "",
               "cost_per_booked": null,
               "cost_per_shown": null,
               "cost_per_closed": null,
               "roi": -100.0,
-              "net": -161.29
+              "net": -1.92
             }
           ],
           "totals": {
             "channel": "Total",
-            "booked": 0,
+            "booked": 1,
             "shown": 0,
-            "closed": 0,
-            "revenue": 0.0,
+            "closed": 1,
+            "revenue": 8997.0,
             "cost": null,
-            "known_cost": 181.13,
+            "known_cost": 614.05,
             "fee": 180.64,
             "ads": null,
             "state": "pending",
             "pending": [
-              "Google Ads"
+              "Instagram"
             ],
             "fee_kind": "",
             "cost_per_booked": null,
@@ -7480,12 +7574,12 @@
             "net": null
           },
           "pending_cost_channels": [
-            "Google Ads"
+            "Instagram"
           ]
         }
       },
       "fee_basis": "Fixed fees prorated by calendar day",
-      "spend_checked_at": "2026-12-18T14:33:09.783Z"
+      "spend_checked_at": "2026-12-19T14:32:51.556Z"
     }
   ]
 }
